@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Montserrat", sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+       background-color: rgb(232, 227, 149);
+    text-align: center;
+    }
+
+header{
+    background-color: rgb(15, 15, 10);
+    color: #be1d1d;
+    padding: 3.5rem ;
+    width: 100%;
+    z-index: 20;
+    align-items: center;
+    position: fixed;
+}
+
+.header-container{
+    max-width: 128rem;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.header-container ul{
+    display: flex;
+    gap: 5rem;
+    list-style: none;
+}
+
+.header-container a{
+    color: #dc1b1b;
+    text-decoration: none;
+   
+}
+
+.header-container a:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+     transition: ease-in-out .4s;
+}
+
+h2 {
+    font-size: 5rem;
+    margin-top: 6rem;      
+    margin-bottom: 2.5rem;
+    padding-bottom: 1rem;
+    background-color: gold;
+    width: 30rem;
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 2rem;
+    }
+p {
+    margin-bottom: 2rem;  
+    line-height: 1.7;
+    font-size: 1.9rem;
+    margin-top: 2rem;
+    background-color: #dc1b1b;
+    color: antiquewhite;
+    border-radius: 2rem;
+}
+section {
+    padding: 4rem ; 
+    margin-bottom: 2rem;    
+    }
+
+img{
+
+    max-width: 70rem;
+    height: 37.au;
+    object-fit: cover;
+    padding-bottom: 2rem;
+}
+
+
