@@ -12,12 +12,13 @@
 
 body{
     font-size: 1.6rem;
-       background-color: rgb(232, 227, 149);
+    background-image: url();
     text-align: center;
+     background-color: #faebd7;
     }
 
 header{
-    background-color: rgb(15, 15, 10);
+    background-color: #be1d1d;
     color: #be1d1d;
     padding: 3.5rem ;
     width: 100%;
@@ -42,7 +43,7 @@ header{
 }
 
 .header-container a{
-    color: #dc1b1b;
+    color: white;
     text-decoration: none;
    
 }
@@ -58,7 +59,7 @@ h2 {
     margin-top: 6rem;      
     margin-bottom: 2.5rem;
     padding-bottom: 1rem;
-    background-color: gold;
+    color: rgb(7, 7, 7);
     width: 30rem;
     display: flex;
     justify-content: center;
@@ -71,8 +72,7 @@ p {
     line-height: 1.7;
     font-size: 1.9rem;
     margin-top: 2rem;
-    background-color: #dc1b1b;
-    color: antiquewhite;
+    color: rgb(17, 17, 16);
     border-radius: 2rem;
 }
 section {

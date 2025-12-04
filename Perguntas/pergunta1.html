@@ -8,45 +8,62 @@
 </head>
 <body>
 
-<header>
-    <div class="header-container" id="header">
-        <nav>
-            <ul>
-                <li><a href="../login.html">Login</a></li>
-                <li>|</li>
-                <li><a href="../cadastro.html">Cadastro</a></li>
-                <li>|</li>
-                <li><a href="../index.html">Inicio</a></li>
-                <li>|</li>
-                <li><a href="../page/historia.html">História</a></li>
-                <li>|</li>
-                <li><a href="culinaria.html">Cultura</a></li>
-                <li>|</li>
-                <li><a href="../page/Pontos.html">Pontos Turísticos</a></li>
-                <li>|</li>
-                <li><a href="../culinaria.html">Culinária</a></li>
-                <li>|</li>
-                <li><a href="../Economia/Economia.html">Economia</a></li>
-                <li>|</li>
-                <li><a href="../quiz.html">Quiz</a></li>
-            </ul>
-        </nav>
-    </div>
-</header>
 
 <main>
-    <h1 class="title">Qual é o principal símbolo da reunificação da Alemanha?</h1>
+    <h1 class="title">Quiz</h1>
 
-    <div class="lg" id="lga">
-        <nav>
-            <ul>
-                <li><a href="pergunta2.html"><button>Castelo de Neuschwanstein</button></a></li>
-                <li><button>Portão de Brandemburgo</button></li>
-                <li><button>Catedral de Colônia</button></li>
-                <li><button>Floresta Negra</button></li>
-            </ul>
-        </nav>
-    </div>
+    <form action="concluido.html" method="GET">
+
+        <div class="lg" id="lga">
+            <nav>
+                <ul>
+
+                    <li>
+                        <h1>1) Qual castelo inspirou a Disney?</h1>
+                        <label><input type="radio" name="p1" value="A"> Castelo de Neuschwanstein</label><br>
+                        <label><input type="radio" name="p1" value="B"> Castelo de Heidelberg</label><br>
+                        <label><input type="radio" name="p1" value="C"> Castelo de Wartburg</label>
+                    </li>
+
+                    <li>
+                        <h1>2) Qual é o símbolo histórico de Berlim?</h1>
+                        <label><input type="radio" name="p2" value="A"> Portão de Viena</label><br>
+                        <label><input type="radio" name="p2" value="B"> Portão de Brandemburgo</label><br>
+                        <label><input type="radio" name="p2" value="C"> Portão Imperial</label>
+                    </li>
+
+                    <li>
+                        <h1>3) Qual é a catedral gótica mais famosa da Alemanha?</h1>
+                        <label><input type="radio" name="p3" value="A"> Catedral de Munique</label><br>
+                        <label><input type="radio" name="p3" value="B"> Catedral de Hamburgo</label><br>
+                        <label><input type="radio" name="p3" value="C"> Catedral de Colônia</label>
+                    </li>
+
+                    <li>
+                        <h1>4) Qual região inspirou muitos contos de fadas?</h1>
+                        <label><input type="radio" name="p4" value="A"> Floresta Negra</label><br>
+                        <label><input type="radio" name="p4" value="B"> Baviera</label><br>
+                        <label><input type="radio" name="p4" value="C"> Renânia</label>
+                    </li>
+
+                    <li>
+                        <h1>5) Onde ficava o famoso muro que dividiu o país?</h1>
+                        <label><input type="radio" name="p5" value="A"> Frankfurt</label><br>
+                        <label><input type="radio" name="p5" value="B"> Berlim</label><br>
+                        <label><input type="radio" name="p5" value="C"> Düsseldorf</label>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button type="submit">Enviar Respostas</button>
+        </div>
+
+    </form>
+</main>
+
 </main>
 </body>
 </html>

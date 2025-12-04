@@ -13,16 +13,16 @@
 body{
     font-size: 1.6rem;
     text-align: center;
-     background-color: rgb(232, 227, 149);
+    background-image: url();
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
+    background-color:  #faebd7;
     }
 
 h1 {
-    background-color: gold;
-    font-size: 9rem;
+    font-size: 5rem;
     margin-top: 20rem;      
     padding-bottom: 1rem;
     width: 45rem;
@@ -39,8 +39,7 @@ section {
 
 
 header{
-    background-color: rgb(15, 15, 10);
-    color: #be1d1d;
+    background-color: #dc1b1b;
     padding: 3.5rem ;
     width: 100%;
     z-index: 20;
@@ -64,7 +63,7 @@ header{
 }
 
 .header-container a{
-    color: #dc1b1b;
+    color: white;
     text-decoration: none;
    
 }

@@ -18,10 +18,11 @@ body{
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
+    background-color:  #faebd7;
     }
 
 header{
-    background-color: rgb(15, 15, 10);
+    background-color: #dc1b1b;
     color: #be1d1d;
     padding: 3.5rem ;
     width: 100%;
@@ -32,20 +33,7 @@ header{
 .title{
     font-size: 6rem;
     margin-top: 7rem;
-}
-.lg button{
-    margin: 2rem;
-    flex-direction: column;
-    padding: 1.5rem;
-    border: 0.1rem solid black;
-    border-radius: 0.5rem;
-    font-size: 2rem;
-}
-.lg button:hover{
-    transform: scale(1.1);
-    font-weight: bold;
-     transition: ease-in-out .4s;
-    cursor: pointer;
+    padding-bottom: 2rem;
 }
 .header-container{
     max-width: 128rem;
@@ -63,7 +51,7 @@ header{
 }
 
 .header-container a{
-    color: #dc1b1b;
+    color: white;
     text-decoration: none;
    
 }
@@ -73,4 +61,9 @@ header{
     font-weight: bold;
      transition: ease-in-out .4s;
 }
-
+p{
+    display: flex;
+    margin-top: 14rem;
+    text-decoration: none;
+    color: white;
+}
